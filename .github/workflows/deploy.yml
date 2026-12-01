@@ -34,7 +34,7 @@ jobs:
         working-directory: extracted/project
         run: |
           npm ci
-          npm run build
+          npm run build -- --base=/-_-.github.io/
           cp dist/index.html dist/404.html
 
       - name: Upload Pages artifact
